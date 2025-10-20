@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>agendamento</title>
+    <link rel="stylesheet" href="agendamento.css">
+</head>
+<body>
+    <div class="conteiner">
+        <label for="text">conveniado</label>
+        <input type="radio" id="sim" name="resposta" value="sim"> sim 
+        <input type="radio" id="nao" name="resposta" value="nao"> nao 
+        <label for="adicionais">serviços adicionais</label>
+        <input type="checkbox" id="retorno" name="respser" value="retorno"> retorno
+        <input type="checkbox" id="exames" name="respser" value="exames"> exames
+        <input type="checkbox" id="teleconsulta" name="respser" value="teleconsulta"> teleconsulta
+        <input type="checkbox" id="receitamedica" name="respser" value="receitamedica"> rceita-medica
+        <label for="textarea">faca uma breve descriçao dos sintomas relacionados </label>
+        <input type="textarea"> 
+        <label for="text">qual o medico responsavel ?</label>
+        <select name="med" id="resmed">
+            <option value="op1">Dr João</option>
+            <option value="op2">Dr(a) Ana</option>
+            <option value="op3">Dr Antonio</option>
+        </select>
+        <button id="btnsalvar">Salvar agendamento</button>
+    </div>
+    
+</body>
+</html>
